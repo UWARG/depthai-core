@@ -55,3 +55,6 @@ libdepthai-core.a
 libdepthai-opencv.a
 libdepthai-resources.a	
 resources/
+CMakeCache.txt
+depthai-opencv-integration.txt
+libdepthai-resources.a
